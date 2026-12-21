@@ -127,6 +127,11 @@
   .contact p{margin-top:24px;color:var(--clay)}
   .contact .links{display:flex;gap:32px;flex-wrap:wrap;margin-top:56px}
   .contact .link{margin-top:0}
+  .biz{margin-top:clamp(72px,10vw,128px);padding-top:clamp(48px,6vw,72px);border-top:1px solid rgba(184,170,151,.35);scroll-margin-top:64px}
+  .biz h3{margin-top:28px;font-size:clamp(22px,2.6vw,32px);font-weight:300;line-height:1.5}
+  .biz .links{margin-top:40px}
+  .biz a[href^=mailto]{text-transform:none;letter-spacing:.02em}
+  @media (max-width:480px){header nav{gap:18px;letter-spacing:.1em}header .mark{letter-spacing:.2em}}
   footer{background:var(--ink);color:var(--stone);padding:24px var(--pad) 40px;font-size:11px;letter-spacing:.16em}
 </style>
 </head>
@@ -136,6 +141,7 @@
   <a class="mark" href="#top">Eegking</a>
   <nav>
     <button onclick="document.getElementById('menu').classList.add('open')">Menu</button>
+    <a href="#business">협찬·협업</a>
     <a href="https://pf.kakao.com/_ExbTTG/chat" target="_blank" rel="noopener">문의</a>
   </nav>
 </header>
@@ -149,6 +155,7 @@
     <li><a href="#camp"><span>04</span>태국 전지훈련</a></li>
     <li><a href="#videos"><span>05</span>영상</a></li>
     <li><a href="#contact"><span>06</span>문의</a></li>
+    <li><a href="#business"><span>07</span>협찬·협업</a></li>
   </ol>
 </div>
 
@@ -334,6 +341,15 @@
     <div class="links">
       <a class="link" href="https://pf.kakao.com/_ExbTTG/chat" target="_blank" rel="noopener">카카오톡 레슨 상담 및 예약</a>
       <a class="link" href="https://www.instagram.com/eegking/" target="_blank" rel="noopener">인스타그램 DM</a>
+    </div>
+    <div class="biz" id="business">
+      <div class="cap">07 — Business</div>
+      <h3>협찬·협업 문의</h3>
+      <p>제품 협찬, 광고, 브랜드 협업 제안을 받습니다.</p>
+      <div class="links">
+        <a class="link" href="mailto:0263264@daum.net">0263264@daum.net</a>
+        <a class="link" href="https://pf.kakao.com/_ExbTTG/chat" target="_blank" rel="noopener">카카오톡으로 문의하기</a>
+      </div>
     </div>
   </section>
 </main>
